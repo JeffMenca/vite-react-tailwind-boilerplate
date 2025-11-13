@@ -1,0 +1,3 @@
+/* Import Tailwind CSS - official method for @tailwindcss/vite plugin
+   see https://tailwindcss.com/docs/installation/using-vite */
+@import "tailwindcss";
