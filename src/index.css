@@ -1,3 +1,5 @@
-/* Import Tailwind CSS - official method for @tailwindcss/vite plugin
-   see https://tailwindcss.com/docs/installation/using-vite */
+/* Import Tailwind CSS v4 - official method for @tailwindcss/vite plugin */
 @import "tailwindcss";
+
+/* Enable dark mode variant - Tailwind v4 */
+@variant dark (&:where(.dark, .dark *));
